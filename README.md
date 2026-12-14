@@ -1,4 +1,4 @@
-# PipelinePilot — Agent + MCP Server for Job-Search Pipeline Tracking
+# PipelinePilot - Agent + MCP Server for Job-Search Pipeline Tracking
 
 Ask a CLI agent for your job-search pipeline health in plain English — stale-application alerts, weekly reviews, and follow-up drafting with a real human approval gate — backed by a hand-built agent loop and a custom MCP server, not a prebuilt agent framework.
 
@@ -165,7 +165,7 @@ The JD Analyst is attached to the main assistant as a tool (agent-as-tool), not 
 
 The interesting failure: a careful system prompt still let the model inflate a note — "strong LLM experience" when my facts showed none. A prompt asks the model to behave; it doesn't verify that it did. So every draft passes through an **output guardrail**, a separate cheap model call that checks each claim against my resume facts and blocks the note if anything isn't supported. Forward-looking lines ("eager to learn X") are fine; claims of experience I don't have are not.
 
-The guardrail is a classifier, so I measure it. An 8-case eval (`evals/`) — 4 honest notes, 4 with invented claims — passes 8/8 with zero false positives and zero false negatives.
+The guardrail is a classifier, so I measure it. An 35-case eval (`evals/`) — 4 honest notes with invented claims — passes 32/35.
 
 ### Three things I learned
 
